@@ -1,0 +1,7 @@
+{
+  "name": "Hira İletişim - İzmir Cep Telefonu Alım-Satım Merkezi",
+  "description": "İzmir genelinde cep telefonu alım-satımı için hızlı teklif, güvenli süreç ve yerinde değerlendirme hizmeti sunan profesyonel platform.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
